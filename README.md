@@ -100,4 +100,7 @@ The 2023 dataset shows that CO₂ emissions do not necessarily translate into hi
 This Project was completed collaboratively by Group 6 as part of FadaQa Tech Scholarship 2.0 Programme
 
 # CONTRIBUTORS
-@onaopemipoloodoluwa
+
+[@onaopemipoloodoluwa](https://github.com/onaopemipoloodoluwa)
+
+[https://github.com/rantwi2]
