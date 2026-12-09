@@ -1,12 +1,3 @@
-[Group6_Dashboard_8Questions (1).xlsx](https://github.com/user-attachments/files/36109235/Group6_Dashboard_8Questions.1.xlsx)
-
-[Group 6 Capstone – Analytical Questions (Step 2).pdf](https://github.com/user-attachments/files/36109627/Group.6.Capstone.Analytical.Questions.Step.2.pdf)
-
-[Global_Country_Dataset_Cleaned.xlsx](https://github.com/user-attachments/files/36109177/Global_Country_Dataset_Cleaned.xlsx)
-
-
-[group6_presentation (1).pdf](https://github.com/user-attachments/files/36109312/group6_presentation.1.pdf)
-
 
 # ENVIRONMENTAL-SUSTAINABILITY-AND-COST-OF-LIVING
 This project explores the sustainability performance of 192 countries using the Global Country Information Dataset (2023), comprising 32 columns of data covering key environmental, economic, demographic, and other supporting indicators related to country-level sustainability. The analysis aims to uncover meaningful patterns, compare sustainability indicators across countries, identify countries with notable strengths and challenges, and explore relationships between different variables. Through data cleaning, exploratory data analysis, and visualisation, this project seeks to transform raw country-level data into actionable insights that contribute to a better understanding of global sustainability and development.
